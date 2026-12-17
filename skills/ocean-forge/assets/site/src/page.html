@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ocean Forge · The Irum Studio</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;overflow:hidden;color:white;background:#152533;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",Arial,sans-serif;user-select:none}
+canvas{display:block;position:fixed;inset:0;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#ui{position:fixed;inset:0;z-index:2;pointer-events:none;background:linear-gradient(#07152544,transparent 17%,transparent 73%,#03101f61);transition:opacity .4s}
+header{display:flex;align-items:center;position:absolute;top:max(25px,env(safe-area-inset-top));left:3.1vw;right:3.1vw;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:13px;text-shadow:0 2px 12px #05172355;font-weight:700;letter-spacing:4px;font-size:17px}
+.logo svg{width:40px;height:36px;filter:drop-shadow(0 2px 4px #1235)}
+.logo span{letter-spacing:1px;font-weight:400;margin-left:-8px;opacity:.8}
+aside,nav{display:flex;align-items:center;gap:4px;pointer-events:auto;box-shadow:inset 0 0 0 1px #e7f9ff35,0 4px 25px #07131f29;background:#0918259c;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);padding:5px;border-radius:28px}
+button{color:inherit;cursor:pointer;background:transparent;font:inherit;font-weight:500;border:0;padding:0;outline-offset:3px;display:flex;align-items:center;justify-content:center;gap:7px;transition:.2s;border-radius:25px;height:38px;min-width:38px}
+button:hover{background:#effbff24}
+button[aria-pressed=true]{background:#eef7fa;color:#132b3a}
+button svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+nav{position:absolute;bottom:max(27px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);font-size:13px;white-space:nowrap;padding:6px 8px}
+nav button[data-mode]{padding:0 15px}
+i{height:18px;width:1px;background:#ffffff45;margin:0 6px}
+#hint{position:absolute;left:50%;transform:translateX(-50%);bottom:91px;font-size:12px;white-space:nowrap;letter-spacing:.2px;text-shadow:0 1px 6px #000;opacity:0;transition:opacity .4s}
+#hint.show{opacity:.96}
+#stats{position:fixed;top:87px;right:3.3vw;font:12px ui-monospace,monospace;text-shadow:0 1px 4px #000;padding:6px 11px;background:#07182988;border-radius:13px}
+#boot{display:grid;place-items:center;position:fixed;inset:0;z-index:4;background:linear-gradient(#587992,#132d42);font-size:14px;letter-spacing:2px;transition:opacity .45s;white-space:pre-wrap;text-align:center}
+#boot.done{opacity:0;pointer-events:none}
+body.hidden #ui{opacity:0}
+body.hidden button,body.hidden nav,body.hidden aside{pointer-events:none}
+@media(max-width:550px){
+header{left:15px;right:15px;top:17px}.logo{font-size:14px;gap:9px;letter-spacing:3px}.logo svg{width:32px}
+nav{padding:5px;gap:1px;font-size:12px}nav button[data-mode]{padding:0 10px;gap:5px}nav button{min-width:34px}nav i{margin:0 3px}
+aside{padding:3px;gap:0}aside button{min-width:33px;height:33px}button svg{width:17px}
+}
+@media(max-width:380px){button[data-mode] svg{display:none}}
+@media(max-height:500px){header{top:10px}nav{bottom:10px}#hint{display:none}}
+#license{pointer-events:auto;position:absolute;left:14px;bottom:12px;padding:0 10px;font-size:11px;background:#05152899;border-radius:16px;min-height:26px;height:auto}
+dialog{max-width:min(90vw,660px);max-height:80vh;border:0;border-radius:18px;color:#effaff;background:#0e2031;user-select:text}
+dialog::backdrop{background:#071119ae}
+dialog pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 ui-monospace,monospace}
+dialog button{padding:0 14px;background:#285071}
+@media(max-width:760px){#license{bottom:auto;top:65px;left:16px}}
+</style></head><body>
+<canvas aria-label="선박과 실시간 바다. 드래그로 회전, 휠로 확대"></canvas>
+<div id="ui">
+<header><div class="logo"><svg viewBox="0 0 42 34" fill="none" stroke="white" stroke-width="2.7"><path d="M3 19L19 4l13 12M1 24q5 3 10 0l9-5q6-3 11 0t10 0M2 30q5 3 11 0l9-5q5-3 10 0t9 0"/></svg>OCEAN <span>FORGE</span></div>
+<aside>
+<button id="orbit" title="자동 회전" aria-label="자동 회전" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9a9 5 0 1 0 4-2M4 5v4h4"/><circle cx="12" cy="12" r="2.4"/></svg></button>
+<button id="clean" title="화면만 보기 · H" aria-label="화면만 보기"><svg viewBox="0 0 24 24"><path d="M2 12S5 5 12 5s10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3.5"/></svg></button>
+<button id="full" title="전체 화면 · F" aria-label="전체 화면"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+</aside></header>
+<output id="stats" hidden></output><div id="hint" role="status"></div>
+<button id="license">© The Irum Studio · License</button>
+<nav aria-label="항해 설정">
+<button data-mode="0" aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.4 4.4l2 2m11.2 11.2 2 2M19.6 4.4l-2 2M6.4 17.6l-2 2"/></svg>한낮</button>
+<button data-mode="1" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 17h20M5 21h14M6 16a6 6 0 1 1 12 0M12 3v4M2 7l3 3M22 7l-3 3"/></svg>노을</button>
+<button data-mode="2" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 15C.5 14 1 7 6 7a6 6 0 0 1 11.5 1 4 4 0 0 1 .5 8m-5-5-4 6h5l-3 5"/></svg>폭풍</button>
+<i></i>
+<button id="view" title="시점 변경 · C" aria-label="시점 변경"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+<button id="pause" title="일시 정지 · Space" aria-label="일시 정지"><svg viewBox="0 0 24 24"><path d="M8 5v14m8 0V5" stroke-width="3"/></svg></button>
+<button id="home" title="처음 시점 · R" aria-label="처음 시점"><svg viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1 7M4 4v6h6"/></svg></button>
+</nav></div>
+<div id="boot" role="status">Ocean Forge  ·  수면을 준비하는 중</div>
+<dialog aria-label="License"><form method="dialog"><button>닫기 · Close</button></form><pre><!--NOTICES--></pre></dialog>
+<!--APPLICATION--></body></html>
