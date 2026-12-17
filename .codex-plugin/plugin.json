@@ -1,0 +1,51 @@
+{
+  "name": "ocean-forge",
+  "version": "1.1.0",
+  "description": "Build an offline Three.js ocean with FFT waves, ship motion, spray and wake. Fit a static boat GLB to the waterline. Free for noncommercial use. Commercial use requires a paid license.",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "email": "support@theirumstudio.com",
+    "url": "https://theirumstudio.com/"
+  },
+  "homepage": "https://github.com/TheIrumStudio/ocean-forge",
+  "repository": "https://github.com/TheIrumStudio/ocean-forge",
+  "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "codex-plugin",
+    "codex-skill",
+    "gemini-cli-extension",
+    "antigravity-plugin",
+    "github-copilot",
+    "cursor-skills",
+    "threejs",
+    "webgl2",
+    "glsl",
+    "ocean",
+    "fft",
+    "simulation",
+    "glb"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Ocean Forge",
+    "shortDescription": "Build interactive oceans",
+    "longDescription": "Build an offline Three.js ocean with FFT waves, ship motion, spray and wake. Fit a static boat GLB to the waterline. Free for noncommercial use. Commercial use requires a paid license. Node.js 22, npm, WebGL 2. Visual approximation only.",
+    "developerName": "The Irum Studio Co., Ltd.",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/TheIrumStudio/ocean-forge",
+    "supportURL": "https://github.com/TheIrumStudio/ocean-forge/issues",
+    "termsOfServiceURL": "https://github.com/TheIrumStudio/ocean-forge/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Build a local sunset ocean with Haemu 07."
+    ],
+    "logo": "./assets/studio.png",
+    "composerIcon": "./assets/studio.png"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ocean Forge"
+  short_description: "Fit a ship to FFT waves and render an offline sea"
+  default_prompt: "$ocean-forge Build a dusk sailing scene with the included Haemu 07. Set waves to 0.8 and wake to 0.6. Test the waterline and return an offline HTML file."

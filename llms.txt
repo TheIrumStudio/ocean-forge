@@ -1,0 +1,19 @@
+# Ocean Forge
+
+> Build an offline Three.js ocean with FFT waves, ship motion, spray and wake. Fit a static boat GLB to the waterline. Free for noncommercial use. Commercial use requires a paid license.
+
+FFT 파도와 선박 움직임, 물보라, 항적을 구현하고 정적 GLB 선박을 수면에 맞춥니다.
+
+Node.js 22, npm, WebGL 2. Visual approximation only.
+
+## Skills
+
+- [ocean-forge](https://raw.githubusercontent.com/TheIrumStudio/ocean-forge/main/skills/ocean-forge/SKILL.md): Fit a ship to FFT waves and render an offline sea
+
+## Setup and terms
+
+- [Examples](https://github.com/TheIrumStudio/ocean-forge#work-with-ai)
+- [한국어](https://github.com/TheIrumStudio/ocean-forge/blob/main/README.ko.md)
+- [License](https://github.com/TheIrumStudio/ocean-forge/blob/main/LICENSE)
+- [Paid commercial use](https://github.com/TheIrumStudio/ocean-forge/blob/main/COMMERCIAL.md)
+- [Marketplace](https://github.com/TheIrumStudio/creative-plugins)
