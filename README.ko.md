@@ -107,3 +107,5 @@ Claude Code에서는 플러그인 명령을, Codex에서는 달러 기호가 붙
 ## 이용 조건
 
 해무 07과 Ocean Forge © 2026 The Irum Studio Co., Ltd. [비영리 이용 조건](LICENSE)에 따라 비영리 목적은 무료이며 영리 이용에는 [사전 유료 서면 계약](COMMERCIAL.md)이 필요합니다. 재배포할 때 저작권 고지와 이용 조건을 유지하고 변경 사항을 밝히세요. [Three.js에는 MIT 라이선스](skills/ocean-forge/assets/site/THREE-LICENSE.txt)가 적용됩니다.
+
+상업 이용 문의와 이용 등록(선택): [theirumstudio.com/license](https://theirumstudio.com/license/)
