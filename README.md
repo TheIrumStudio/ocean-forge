@@ -107,3 +107,5 @@ For a chat assistant without local execution, attach the relevant SKILL.md or sh
 ## Credits and use
 
 Haemu 07 and Ocean Forge © 2026 The Irum Studio Co., Ltd. Free for [noncommercial use](LICENSE) under the stated conditions. Commercial work requires a [paid written license in advance](COMMERCIAL.md). Keep attribution, terms and a description of your changes when redistributing. [Three.js uses the MIT license](skills/ocean-forge/assets/site/THREE-LICENSE.txt).
+
+Commercial license inquiries and optional use registration: [theirumstudio.com/license](https://theirumstudio.com/license/en/)
