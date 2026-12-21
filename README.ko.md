@@ -8,7 +8,7 @@
 
 [English](README.md) · [Codex 스킬](skills/ocean-forge/SKILL.md) · [비영리 이용 조건](LICENSE) · [영리 이용 계약](COMMERCIAL.md)
 
-![바다 위를 항해하는 해무 07](docs/preview.jpg)
+<img src="docs/preview.gif" alt="한낮, 노을, 폭풍으로 바뀌는 바다 위를 항해하는 해무 07" width="100%">
 
 ## 시작하기
 
