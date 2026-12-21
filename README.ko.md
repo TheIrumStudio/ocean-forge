@@ -2,13 +2,13 @@
 
 [AI에게 작업 맡기기](#ai에게-작업-맡기기) · [스킬과 플러그인](https://github.com/TheIrumStudio/creative-plugins) · [작품과 요청 예시](https://theirumstudio.github.io/creative-plugins/) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=irum-creative-mcp)
 
-[**오프라인 데모 내려받기**](https://github.com/TheIrumStudio/ocean-forge/raw/refs/heads/main/docs/Ocean-Forge.html) · [ZIP](https://github.com/TheIrumStudio/ocean-forge/archive/refs/heads/main.zip)
+[**라이브 데모 열기 ↗**](https://theirumstudio.github.io/ocean-forge/) · [**오프라인 데모 내려받기**](https://github.com/TheIrumStudio/ocean-forge/raw/refs/heads/main/docs/Ocean-Forge.html) · [ZIP](https://github.com/TheIrumStudio/ocean-forge/archive/refs/heads/main.zip)
 
 해양 조사선 **해무 07**과 바다를 HTML 한 파일로 만듭니다. 뱃머리에서 흩어지는 물보라를 가까이 보거나, 노을과 폭풍 속에서 선박이 어떻게 움직이는지 살펴보세요. 직접 만든 GLB 선박으로 교체할 수도 있습니다.
 
 [English](README.md) · [Codex 스킬](skills/ocean-forge/SKILL.md) · [비영리 이용 조건](LICENSE) · [영리 이용 계약](COMMERCIAL.md)
 
-<img src="docs/preview.gif" alt="한낮, 노을, 폭풍으로 바뀌는 바다 위를 항해하는 해무 07" width="100%">
+<a href="https://theirumstudio.github.io/ocean-forge/"><img src="docs/preview.gif" alt="한낮, 노을, 폭풍으로 바뀌는 바다 위를 항해하는 해무 07" width="100%"></a>
 
 ## 시작하기
 
