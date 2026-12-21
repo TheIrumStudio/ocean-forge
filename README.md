@@ -8,7 +8,7 @@ Put a ship to sea in one offline HTML file. Drag around **Haemu 07**, watch spra
 
 [한국어](README.ko.md) · [Codex skill](skills/ocean-forge/SKILL.md) · [Noncommercial license](LICENSE) · [Paid commercial use](COMMERCIAL.md)
 
-![Haemu 07 at sea](docs/preview.jpg)
+<img src="docs/preview.gif" alt="Haemu 07 at sea as the light changes from midday to dusk to a squall" width="100%">
 
 ## Launch
 
