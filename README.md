@@ -2,13 +2,13 @@
 
 [Work with AI](#work-with-ai) · [Skills and plugins](https://github.com/TheIrumStudio/creative-plugins) · [Gallery and prompts](https://theirumstudio.github.io/creative-plugins/) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=irum-creative-mcp)
 
-[**Download the offline demo**](https://github.com/TheIrumStudio/ocean-forge/raw/refs/heads/main/docs/Ocean-Forge.html) · [ZIP](https://github.com/TheIrumStudio/ocean-forge/archive/refs/heads/main.zip)
+[**Open the live demo ↗**](https://theirumstudio.github.io/ocean-forge/) · [**Download the offline demo**](https://github.com/TheIrumStudio/ocean-forge/raw/refs/heads/main/docs/Ocean-Forge.html) · [ZIP](https://github.com/TheIrumStudio/ocean-forge/archive/refs/heads/main.zip)
 
 Put a ship to sea in one offline HTML file. Drag around **Haemu 07**, watch spray lift from the bow, and switch from afternoon light to a squall. Bring a static GLB to try your own hull.
 
 [한국어](README.ko.md) · [Codex skill](skills/ocean-forge/SKILL.md) · [Noncommercial license](LICENSE) · [Paid commercial use](COMMERCIAL.md)
 
-<img src="docs/preview.gif" alt="Haemu 07 at sea as the light changes from midday to dusk to a squall" width="100%">
+<a href="https://theirumstudio.github.io/ocean-forge/"><img src="docs/preview.gif" alt="Haemu 07 at sea as the light changes from midday to dusk to a squall" width="100%"></a>
 
 ## Launch
 
